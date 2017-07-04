@@ -1,0 +1,3 @@
+Welcome to the digitaltransformation wiki!
+
+I am experimenting with the GitHub wiki platform to see how easy it would be to make a resource list around digital transformation. Am guessing probably not very...
